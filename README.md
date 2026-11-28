@@ -21,3 +21,12 @@ The checked-in `app.json` has an empty network whitelist because the real backen
 Run `.venv/Scripts/python -m pytest tests/test_api.py -q -p no:cacheprovider` and, in `apps/g2`, `npm run build`, `npm run test:lifecycle`, and `npm run test:pack`. These tests use local fixtures; they do not establish physical G2 behavior. See [testing](docs/testing.md).
 
 The G2 client builds upon the MIT-licensed [official ASR starter](https://github.com/even-realities/evenhub-templates), commit `8cb01354f5ee914c5fab97d06e6d13b28eeb5815`. The simulator spike is in `tests/spikes`. Physical hardware has not been tested.
+
+
+## Hackathon disclosure and demo privacy
+
+The pre-existing Even Realities ASR starter was adapted for this project; its license is preserved in `apps/g2/UPSTREAM-LICENSE`. Runtime libraries and tools are listed in the package and Python dependency files. Team members should disclose any other code that existed before the hackathon and confirm team eligibility before submitting.
+
+Scribe does not trade, give financial advice, or hold user funds. Its demo reads fictional project notes and, only after explicit confirmation, writes a new note to a dedicated Notion demo workspace. It is not a read-only application. Use only material you have permission to record and share, and use synthetic content for public demos. Audio is sent to Deepgram; the transcript and selected project excerpts may be sent to OpenRouter and its model providers. Provider retention and training settings depend on the account and provider and must be checked before using personal or confidential material. No zero-retention guarantee is made.
+
+Keep API credentials, access codes, local databases, recordings, and personal data out of the repository and demo materials. The project is a single-workspace prototype, not a production multi-user service.
