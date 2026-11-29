@@ -1,5 +1,7 @@
-# Demo preparation
+# Demo
 
-The demo is not ready. Once real integrations are verified, seed The Forgotten King with a Chapter 4 note about an advisor hiding a rebel letter and a second unrelated project. Demonstrate project selection, a spoken idea, the original transcript, a source-grounded connection, explicit confirmation and the real resulting Notion page. Show cancellation and a recall flow if stable. Clearly identify simulator testing and synthetic content.
+Open the [Scribe browser demo](https://scribe-web-production-776fa719.up.railway.app/web.html), choose **Open Scribe**, and enter the judge access code provided with the submission. Select a fictional project, then type an idea or record up to 30 seconds. Choose **Find connections**, review the original text and any sourced connection, and select **Save to Notion** or **Discard**. Saving requires explicit confirmation.
 
-Working video target: under three minutes, subject to confirmation of official event requirements. Record the simulator display and the resulting Notion page; do not show secrets, private content or simulated provider results as real.
+The workspace is shared. Use fictional content only; audio is sent to Deepgram and selected project material may be sent to OpenRouter. The reusable judge code expires on 4 December 2026 at 23:59 UTC.
+
+In the Even Hub simulator, use Up and Down to choose a project or mode, Click to select or stop recording, and Double Click to discard. The browser is a separate capture interface; it does not prove physical G2 behavior.

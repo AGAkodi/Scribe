@@ -1,6 +1,6 @@
 # Scribe
 
-Scribe is a work-in-progress writing companion for the Even G2 simulator. It captures deliberately initiated audio, retrieves a selected Notion project's text and asks for confirmation before a proposed new note is written. The MVP is **not yet ready for production or a hackathon demo**; see [blockers](docs/blockers.md) and [progress](docs/progress.md).
+Scribe is a demo-stage writing companion for Even G2. It captures deliberately initiated audio, retrieves a selected Notion project's text and asks for confirmation before a proposed new note is written. A browser workspace and Railway-hosted API are available for the demo; physical G2 hardware and the full deployed recording-to-save flow still need verification. See [remaining work](docs/blockers.md) and [demo instructions](docs/demo.md).
 
 ## Local development
 
@@ -20,14 +20,13 @@ Actions are bound to the paired session that created them. Actions created befor
 
 ## Even Hub package
 
-The checked-in `app.json` has an empty network whitelist because the real backend is not deployed yet. Do not pack that manifest directly. Once the HTTPS backend exists, from `apps/g2` set `$env:SCRIBE_API_ORIGIN='https://your-backend.example'` and run `npm run pack`. The script validates the exact non-local HTTPS origin, adds it to the `network` permission, builds the client with the same fixed origin, and invokes the Even Hub CLI with the installed SDK version. Configure backend CORS for the actual app origin separately. A package built with an example origin is not usable for the real backend.
+The checked-in `app.json` has an empty network whitelist. Do not pack that manifest directly. From `apps/g2`, set `$env:SCRIBE_API_ORIGIN='https://scribe-api-production-edb7f157.up.railway.app'` and run `npm run pack`. The script validates the HTTPS origin, adds it to the `network` permission, builds the client with the same fixed origin, and invokes the Even Hub CLI with the installed SDK version. Configure backend CORS for the actual app origin separately. The resulting package still needs end-to-end verification with the deployed API.
 
 ## Verification
 
 Run `.venv/Scripts/python -m pytest tests/test_api.py -q -p no:cacheprovider` and, in `apps/g2`, `npm run build`, `npm run test:lifecycle`, and `npm run test:pack`. These tests use local fixtures; they do not establish physical G2 behavior. See [testing](docs/testing.md).
 
 The G2 client builds upon the MIT-licensed [official ASR starter](https://github.com/even-realities/evenhub-templates), commit `8cb01354f5ee914c5fab97d06e6d13b28eeb5815`. The simulator spike is in `tests/spikes`. Physical hardware has not been tested.
-
 
 ## Hackathon disclosure and demo privacy
 
